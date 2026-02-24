@@ -14,7 +14,7 @@ const app = express();
 app.use('/uploads', express.static('uploads'));
 
 // middleware
-app.use(cors({origin: 'https://dass-assignment1-psi.vercel.app/'}));
+app.use(cors());
 app.use(express.json());
 
 mongoose.connect(process.env.MONGO_URL)
